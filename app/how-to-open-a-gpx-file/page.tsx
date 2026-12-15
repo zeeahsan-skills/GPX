@@ -1,0 +1,12 @@
+
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "How to Open a GPX File (Windows, Mac, Android, iPhone)", description: "Step-by-step guide to opening GPX files on Windows, Mac, Android and iPhone — plus the fastest way: free online in your browser, no install.", alternates: { canonical: "/how-to-open-a-gpx-file/" } };
+export default function Page() { return (<article className="mx-auto max-w-3xl space-y-5 text-slate-700">
+<h1 className="text-4xl font-extrabold tracking-tight text-ink">How to Open a GPX File</h1>
+<p>A GPX file holds a recorded route from a GPS watch, phone or app. The fastest way to open one is online: drop it into our free <a className="font-semibold text-blue-600" href="/">GPX viewer</a> and the route, distance and elevation appear instantly — nothing to install, and the file never leaves your device. Prefer an app? Here is how on each platform.</p>
+<h2 className="text-2xl font-bold text-ink">Windows</h2><p>Install a free desktop app such as GPXSee or use Google Earth Pro (File → Open, then choose your .gpx). Double-clicking a GPX file usually does nothing until you associate it with an app, so opening it from inside the app — or in the browser viewer — is more reliable.</p>
+<h2 className="text-2xl font-bold text-ink">Mac</h2><p>Google Earth Pro and GPXSee both run on macOS. Alternatively, drag the file into the <a className="font-semibold text-blue-600" href="/">online GPX viewer</a> in Safari or Chrome; it works the same as on Windows.</p>
+<h2 className="text-2xl font-bold text-ink">Android</h2><p>Apps such as OsmAnd, Komoot and Strava can import GPX files: download the file, then use the app's import or "open with" option. If a link opens the file as text, save it first and import it from the app, or open it in the browser viewer.</p>
+<h2 className="text-2xl font-bold text-ink">iPhone</h2><p>Save the file to the Files app, then share it to an app that reads GPX, such as Komoot, AllTrails or Strava. The browser viewer also works in Safari if you just want to see the route.</p>
+<h2 className="text-2xl font-bold text-ink">Still stuck?</h2><p>If the file will not open anywhere, it may be corrupted or may actually be a different format with a .gpx name. Read <a className="font-semibold text-blue-600" href="/what-is-a-gpx-file/">what a GPX file contains</a> to check, or clean the track up in the <a className="font-semibold text-blue-600" href="/gpx-editor/">GPX editor</a>.</p>
+</article>); }
