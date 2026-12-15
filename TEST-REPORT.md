@@ -36,3 +36,11 @@ Logic tests: Node + jsdom DOMParser against lib/gpx.ts + lib/kml.ts with sample 
 - list_projects (with and without teamId) and create_deployment (preview, 26 files inline): both FAIL 403 forbidden, scope "local-6536" — "You must re-authenticate to this scope or use a token with access to this scope."
 - Recovery tool authorize_team_access: not available ("no reviewed permission binding"). Reconnect did not fix team-scope authorization.
 - No deployment created, no preview URL, production untouched, no domain connected. Live route/noindex curl verification pending preview URL.
+
+## Final deployment (2026-12-15, zip Drop to Deploy)
+- PASS: zip uploaded via Vercel dashboard (his Chrome), project gpx-website, Next.js detected.
+- PASS: NEXT_PUBLIC_NOINDEX=true set (Production+Preview), redeployed Ready.
+- PASS: https://gpx-website.vercel.app all 7 routes HTTP 200 + noindex meta, robots.txt Disallow: / (curl verified).
+- PASS: GitHub repo https://github.com/zeeahsan-skills/GPX 30 files pushed main ae6cf64, verified.
+- NOTE: Vercel labels zip deploy Production; no custom domain. Real launch = domain + NEXT_PUBLIC_NOINDEX=false + NEXT_PUBLIC_SITE_URL.
+- FAIL: none. NOT IMPLEMENTED: KMZ, Phase 2/3, custom domain (pending Ahsan review).
