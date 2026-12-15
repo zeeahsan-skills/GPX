@@ -47,7 +47,8 @@ export default function Editor() {
             <div className="flex flex-wrap items-end gap-3 border-t pt-4">
               <label className="text-sm font-medium">Split at {splitAt}%
                 <input type="range" min={5} max={95} value={splitAt} onChange={(e) => setSplitAt(+e.target.value)} className="block w-48 accent-blue-600" /></label>
-              <button className={btn} onClick={() => { const i = Math.floor((splitAt / 100) * trimmed.length); download("part-1.gpx", buildGpx(name + " part 1", [trimmed.slice(0, i + 1)]), "application/gpx+xml"); setTimeout(() => download("part-2.gpx", buildGpx(name + " part 2", [trimmed.slice(i)]), "application/gpx+xml"), 600); setStatus("Split parts downloading: part-1.gpx and part-2.gpx."); }}>Download split parts</button>
+              <button className={btn} onClick={() => { const i = Math.floor((splitAt / 100) * trimmed.length); download("part-1.gpx", buildGpx(name + " part 1", [trimmed.slice(0, i + 1)]), "application/gpx+xml"); setStatus("part-1.gpx downloaded."); }}>Download part 1</button>
+              <button className={btn} onClick={() => { const i = Math.floor((splitAt / 100) * trimmed.length); download("part-2.gpx", buildGpx(name + " part 2", [trimmed.slice(i)]), "application/gpx+xml"); setStatus("part-2.gpx downloaded."); }}>Download part 2</button>
               <button className="rounded-full bg-blue-600 px-5 py-2 text-sm font-semibold text-white hover:bg-blue-700" onClick={() => download("edited.gpx", buildGpx(name, [trimmed]), "application/gpx+xml")}>Download edited GPX</button>
             </div>
           </div>
